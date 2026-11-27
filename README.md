@@ -1,7 +1,4 @@
 # VantaCut
-[README.md](https://github.com/user-attachments/files/35522831/README.md)
-A l# VantaCut
-
 A lightweight Windows desktop video editor starter built with **C# and WPF**. It has no NuGet package dependencies.
 
 ## What works
